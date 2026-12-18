@@ -1,5 +1,10 @@
 # AI Career OS
 
+<p align="center">
+  <img src="https://payamfirouzfar.github.io/assets/workrag-workflow.svg" alt="workrag custom 3D project illustration" width="100%" />
+</p>
+
+
 AI Career OS is an experimental assistant for organising a job search. It turns a resume into a structured profile, finds and ranks relevant roles, prepares application material, and keeps a human approval step before any submission action.
 
 The project focuses on a problem I care about: job-search tools should help with repetitive work without inventing experience or taking irreversible actions on a person's behalf.
